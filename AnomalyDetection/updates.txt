@@ -1,0 +1,3 @@
+One thing I have in mind is completely removing the detection with Yolo and just doing background subtraction. This is lightweight and would allow me to implement the tracker finally.
+
+I'll also re-implement the optical flow by myself, or at least try to understand what the fuck was going down
