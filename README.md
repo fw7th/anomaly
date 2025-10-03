@@ -1,22 +1,22 @@
-# 🚀 Real-Time Video Processing and Security Detection System
+# Real-Time Video Processing and Security Detection System
 
 ## Overview  
 This project is an **AI-powered smart zone monitoring system** designed for **security applications**.  
 Instead of complex action recognition, it detects **unauthorized presence** in predefined restricted areas.
 
 ### Why This?  
-- ⚡ **Lightweight and fast** compared to full action recognition.  
-- 🛠️ **Easier deployment** for real-world setups.  
-- 🎥 **Works seamlessly with static surveillance cameras.**
+- **Lightweight and fast** compared to full action recognition.  
+- **Easier deployment** for real-world setups.  
+- **Works seamlessly with static surveillance cameras.**
 
 ---
 
 ## Features  
-- ✅ **Real-time video processing** with support for files, RTSP streams, and camera inputs.  
-- ✅ **Multi-threaded architecture** for optimized performance.  
-- ✅ **Intrusion detection** in marked zones.  
-- ✅ **Configurable detection areas** for flexible security setups.  
-- ✅ **Real-time alerts and notifications.**  
+- **Real-time video processing** with support for files, RTSP streams, and camera inputs.  
+- **Multi-threaded architecture** for optimized performance.  
+- **Intrusion detection** in marked zones.  
+- **Configurable detection areas** for flexible security setups.  
+- **Real-time alerts and notifications.**  
 - 🔄 **(Planned)** API for easy integration.  
 - 🔄 **(Planned)** Edge device deployment for low-power efficiency.
 
@@ -79,9 +79,9 @@ With selected detection accuracy:
 ---
 
 ## How It Works
-1. 🗺️ Define restricted zones on the surveillance feed.
-2. 🎯 Detect intrusions inside the marked areas.
-3. 📢 Trigger alerts and log unauthorized access.
+1. Define restricted zones on the surveillance feed.
+2. Detect intrusions inside the marked areas.
+3. Trigger alerts and log unauthorized access.
 
 ---
 
@@ -101,25 +101,13 @@ This system uses a modular pipeline:
 ---
 
 ## Future Plans
-- 📈 Optimize model for real-time processing.
+- Optimize model for real-time processing.
 
-- ☁️ Deploy a cloud-based API version.
+- Deploy a cloud-based API version.
 
-- 🎯 Improve detection accuracy and lower false positives.
+- Improve detection accuracy and lower false positives.
   
-- 🧠 Integrate facial recognition for authorized faces.
-
----
-
-## Contributing
-Pull requests, suggestions, and issue reports are welcome!
-
----
-
-## Connect
-🔗 **LinkedIn: (https://www.linkedin.com/in/7th-david/)** 
-
-🐦 **Twitter/X: [@fw7th](https://twitter.com/fw7th)** 
+- Integrate facial recognition for authorized faces.
 
 ---
 
